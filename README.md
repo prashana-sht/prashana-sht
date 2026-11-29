@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> High thoughts must have high language.
+> My definition of success is control.
 >
-> — Aristophanes
+> — Kenneth Branagh
 <!--END_SECTION:quote-->
 
 ---
