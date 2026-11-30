@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> My definition of success is control.
+> One never does wrong by doing right.
 >
-> — Kenneth Branagh
+> — Norman Vincent Peale
 <!--END_SECTION:quote-->
 
 ---
