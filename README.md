@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> One never does wrong by doing right.
+> Absurdity is the ecstasy of intellectualism.
 >
-> — Norman Vincent Peale
+> — Criss Jami
 <!--END_SECTION:quote-->
 
 ---
