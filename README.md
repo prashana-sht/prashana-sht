@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Absurdity is the ecstasy of intellectualism.
+> He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.
 >
-> — Criss Jami
+> — Miguel de Cervantes
 <!--END_SECTION:quote-->
 
 ---
