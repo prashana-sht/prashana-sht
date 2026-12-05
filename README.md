@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.
+> From morning till night, we should never rely on a single thing.
 >
-> — Miguel de Cervantes
+> — Huang Po
 <!--END_SECTION:quote-->
 
 ---
