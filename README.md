@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> From morning till night, we should never rely on a single thing.
+> A leader leads by example, not by force.
 >
-> — Huang Po
+> — Sun Tzu
 <!--END_SECTION:quote-->
 
 ---
