@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> If you've made a mistake, it's better just to laugh at it.
+> Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
 >
-> — Zen Proverb
+> — Earl Nightingale
 <!--END_SECTION:quote-->
 
 ---
