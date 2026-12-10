@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
+> It's much better to do good in a way that no one knows anything about it.
 >
-> — Earl Nightingale
+> — Leo Tolstoy
 <!--END_SECTION:quote-->
 
 ---
