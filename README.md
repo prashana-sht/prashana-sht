@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> It's much better to do good in a way that no one knows anything about it.
+> Nothing is really work unless you would rather be doing something else.
 >
-> — Leo Tolstoy
+> — James Matthew Barrie
 <!--END_SECTION:quote-->
 
 ---
