@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Nothing is really work unless you would rather be doing something else.
+> A goal is a dream with a deadline.
 >
-> — James Matthew Barrie
+> — Napoleon Hill
 <!--END_SECTION:quote-->
 
 ---
