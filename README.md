@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> A goal is a dream with a deadline.
+> You are not only responsible for what you say, but also for what you do not say.
 >
-> — Napoleon Hill
+> — Martin Luther
 <!--END_SECTION:quote-->
 
 ---
