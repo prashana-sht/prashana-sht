@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> You are not only responsible for what you say, but also for what you do not say.
+> A dream you dream alone is only a dream. A dream you dream together is reality.
 >
-> — Martin Luther
+> — Yoko Ono
 <!--END_SECTION:quote-->
 
 ---
