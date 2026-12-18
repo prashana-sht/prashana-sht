@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.
+> Start the day with love, spend the day with love, fill the day with love and end the day with love.
 >
-> — Robert Kiyosaki
+> — Sathya Sai Baba
 <!--END_SECTION:quote-->
 
 ---
