@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Start the day with love, spend the day with love, fill the day with love and end the day with love.
+> We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.
 >
-> — Sathya Sai Baba
+> — Mother Teresa
 <!--END_SECTION:quote-->
 
 ---
