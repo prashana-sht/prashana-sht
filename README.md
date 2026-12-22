@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.
+> Facts are the enemy of truth.
 >
-> — Mother Teresa
+> — Miguel de Cervantes
 <!--END_SECTION:quote-->
 
 ---
