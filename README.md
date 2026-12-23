@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Facts are the enemy of truth.
+> You are not only responsible for what you say, but also for what you do not say.
 >
-> — Miguel de Cervantes
+> — Martin Luther
 <!--END_SECTION:quote-->
 
 ---
