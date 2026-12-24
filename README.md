@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> You are not only responsible for what you say, but also for what you do not say.
+> In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.
 >
-> — Martin Luther
+> — Eric Hoffer
 <!--END_SECTION:quote-->
 
 ---
