@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> Change is hardest at the beginning, messiest in the middle and best at the end.
+> It is the power of thought that gives man power over nature.
 >
-> — Robin Sharma
+> — Hans Christian Andersen
 <!--END_SECTION:quote-->
 
 ---
