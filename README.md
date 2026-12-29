@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> It is the power of thought that gives man power over nature.
+> The difference between winning and losing is most often not quitting.
 >
-> — Hans Christian Andersen
+> — Walt Disney
 <!--END_SECTION:quote-->
 
 ---
