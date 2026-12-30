@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> The difference between winning and losing is most often not quitting.
+> Failure is feedback. Learn from it and move on.
 >
-> — Walt Disney
+> — Jack Butcher
 <!--END_SECTION:quote-->
 
 ---
