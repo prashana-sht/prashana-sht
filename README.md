@@ -52,9 +52,9 @@ Pair Extraordinaire ×3 &nbsp;•&nbsp; Pull Shark ×3 &nbsp;•&nbsp; YOLO &nbs
 ## 💭 Quote of the Day
 
 <!--START_SECTION:quote-->
-> If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.
+> Most people achieved their greatest success one step beyond what looked like their greatest failure.
 >
-> — Unknown
+> — Brian Tracy
 <!--END_SECTION:quote-->
 
 ---
